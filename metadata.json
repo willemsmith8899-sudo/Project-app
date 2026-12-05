@@ -1,0 +1,6 @@
+{
+  "name": "Fieldbook",
+  "description": "Organize your projects into structured execution plans, failure-mode safeguards, and scientific process explanations, with direct Gemini chat import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
